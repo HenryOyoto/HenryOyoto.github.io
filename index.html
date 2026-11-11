@@ -19,10 +19,9 @@
     <a href="#top" class="logo">Henry<span>Oyoto</span></a>
     <nav class="nav" id="nav">
       <a href="#about">About</a>
-      <a href="#services">Services</a>
+      <a href="#services">What I do</a>
+      <a href="#process">How I work</a>
       <a href="#projects">Projects</a>
-      <a href="#tools">Tools</a>
-      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -31,26 +30,53 @@
   </div>
 </header>
 
-<!-- ============ HERO — full-bleed background, text LEFT-aligned ============ -->
-<section class="hero">
-  <img class="hero-bg" src="assets/images/hero-home-embedded-systems.jpg" alt="" aria-hidden="true" />
-  <div class="hero-overlay"></div>
+<!-- ============ HERO: copy on the left, slide image on the right, one tint per slide ============ -->
+<section class="hx" id="hero" aria-roledescription="carousel" aria-label="Henry Oyoto">
+  <div class="hx-bgs" aria-hidden="true">
+    <div class="hx-pane hx-bg hx-bg--blue is-active" data-slide="0"></div>
+    <div class="hx-pane hx-bg hx-bg--green" data-slide="1"></div>
+    <div class="hx-pane hx-bg hx-bg--yellow" data-slide="2"></div>
+    <div class="hx-pane hx-bg hx-bg--ice" data-slide="3"></div>
+  </div>
 
-  <div class="hero-inner">
-    <p class="eyebrow">Electrical and Computer Engineer </p>
-    <h1>Hi, I'm <span>Henry Oyoto</span></h1>
-    <p class="hero-tagline">PCB Design &nbsp;|&nbsp; Embedded Systems &nbsp;|&nbsp; Python Automation &nbsp;|&nbsp; IoT</p>
-    <p class="hero-text">
-      I design and develop electronics, embedded systems, connected devices and engineering software,
-      with supporting CAD, Python automation and technical documentation where the project requires it.
-      My work spans both hardware and software, from PCB development and embedded control to
-      scripting, data handling and office automation.
-    </p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary">View Projects</a>
-      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+  <div class="hx-inner">
+    <div class="hx-copy">
+      <p class="hx-eyebrow">Electrical and Computer Engineer</p>
+      <h1 class="hx-title">Hi, I'm <span>Henry Oyoto</span></h1>
+      <p class="hx-sub">I specialize in PCB design, embedded systems, Python automation and IoT</p>
+
+      <div class="hx-lists">
+      <ul class="hx-pane hx-list is-active" data-slide="0"><li>Schematic capture and PCB layout</li><li>3D board models and design-rule checks</li><li>BOMs and design review</li></ul>
+      <ul class="hx-pane hx-list" data-slide="1"><li>ESP32, Arduino and Raspberry Pi</li><li>Sensors, connectivity and monitoring</li><li>Robots, drones and connected devices</li></ul>
+      <ul class="hx-pane hx-list" data-slide="2"><li>AutoCAD and engineering drawings</li><li>3D enclosures and models</li><li>Reports and technical documentation</li></ul>
+      <ul class="hx-pane hx-list" data-slide="3"><li>IoT dashboards and monitoring</li><li>Python scripts and Excel automation</li><li>Desktop tools for repetitive tasks</li></ul>
+      </div>
+
+      <div class="hx-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <div class="hx-controls">
+        <button type="button" class="hx-arrow" data-dir="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+        <div class="hx-dots"><button type="button" class="hx-dot is-active" data-go="0" aria-label="PCB Design, Layout &amp; 3D" aria-current="true"></button><button type="button" class="hx-dot" data-go="1" aria-label="Embedded Systems &amp; IoT"></button><button type="button" class="hx-dot" data-go="2" aria-label="Engineering Design &amp; CAD"></button><button type="button" class="hx-dot" data-go="3" aria-label="Dashboards &amp; Python Automation"></button></div>
+        <button type="button" class="hx-arrow" data-dir="1" aria-label="Next slide"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+        <span class="hx-label" id="hxLabel" aria-live="polite">PCB Design, Layout &amp; 3D</span>
+      </div>
+    </div>
+
+    <div class="hx-stage">
+      <div class="hx-pane hx-slide-img is-active" data-slide="0"><img src="assets/images/hero/hero-pcb-3d.webp" alt="3D view of a multi-layer PCB layout" width="1030" height="625" fetchpriority="high" decoding="async" class="hx-img hx-img--cutout" /></div>
+      <div class="hx-pane hx-slide-img" data-slide="1"><img src="assets/images/hero/hero-embedded-scene.webp" alt="A drone, a four-wheel robot and a robotic arm built on embedded controllers" width="1480" height="1260" loading="lazy" decoding="async" class="hx-img hx-img--cutout" /></div>
+      <div class="hx-pane hx-slide-img" data-slide="2"><img src="assets/images/hero/hero-enclosure-cad.webp" alt="3D CAD model of an enclosure with a display, battery and PCB inside" width="1036" height="748" loading="lazy" decoding="async" class="hx-img hx-img--cutout" /></div>
+      <div class="hx-pane hx-slide-img" data-slide="3"><img src="assets/images/hero/hero-iot-dashboard.webp" alt="IoT monitoring dashboard showing device status, alerts and live sensor readings" width="773" height="630" loading="lazy" decoding="async" class="hx-img hx-img--blend" /></div>
     </div>
   </div>
+</section>
+
+<!-- ============ TOOLS: scrolls left to right, pauses on hover ============ -->
+<section class="hx-tools" aria-label="Tools and technologies">
+  <div class="hx-tools__track" id="toolsTrack"></div>
 </section>
 
 <!-- ============ ABOUT ============ -->
@@ -84,82 +110,87 @@
   </div>
 </section>
 
-<!-- ============ SERVICES ============ -->
+<!-- ============ WHAT I DO ============ -->
 <section class="section section-alt" id="services">
   <div class="container">
-    <h2>What I offer</h2>
-    <p class="section-lead">
-      Practical technical work across hardware, software, automation and engineering documentation.
-    </p>
+    <h2 class="wd-title">The <mark class="hl hl-blue">board</mark>, the <mark class="hl hl-green">firmware</mark> and the <mark class="hl hl-yellow">software</mark> around it.</h2>
 
-    <div class="services-list services-list-four">
-      <article class="service-item">
-        <div class="service-media"><img src="assets/images/services-pcb.jpg" alt="Electronics systems and PCB design" loading="lazy" /></div>
-        <div class="service-body">
-          <div class="service-index">01</div>
-          <h3>Electronics Systems &amp; PCB Design</h3>
-          <ul>
-            <li>Circuit schematics and component selection</li>
-            <li>PCB layout, routing and design-rule checks</li>
-            <li>3D board design and fabrication preparation</li>
-            <li>BOM preparation and design review</li>
-          </ul>
+    <div class="wd-list">
+      <article class="wd-row wd-row--blue">
+        <span class="wd-num">01</span>
+        <div class="wd-main">
+          <h3>PCB design</h3>
+          <p class="wd-lead">From a circuit idea to a board that is ready to be made.</p>
         </div>
+        <dl class="wd-detail">
+          <div><dt>You get</dt><dd>Schematics, PCB layout, a 3D board model, a bill of materials and design review notes.</dd></div>
+          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">KiCad</span><span class="wd-chip">EasyEDA</span><span class="wd-chip">Proteus</span></dd></div>
+        </dl>
       </article>
 
-      <article class="service-item">
-        <div class="service-media"><img src="assets/images/projects-iot.jpg" alt="Embedded systems and IoT development" loading="lazy" /></div>
-        <div class="service-body">
-          <div class="service-index">02</div>
-          <h3>Embedded Systems &amp; IoT</h3>
-          <ul>
-            <li>ESP32, Arduino and microcontroller development</li>
-            <li>Raspberry Pi and sensor interfaces</li>
-            <li>Data acquisition, connectivity and monitoring</li>
-            <li>Supporting dashboards or software where required</li>
-          </ul>
+      <article class="wd-row wd-row--green">
+        <span class="wd-num">02</span>
+        <div class="wd-main">
+          <h3>Embedded systems and IoT</h3>
+          <p class="wd-lead">Devices that read sensors, act on what they read and report it online.</p>
         </div>
+        <dl class="wd-detail">
+          <div><dt>You get</dt><dd>Firmware for ESP32, Arduino and Raspberry Pi, sensor interfaces, data acquisition and a dashboard where one is needed.</dd></div>
+          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">Embedded C/C++</span><span class="wd-chip">I2C</span><span class="wd-chip">SPI</span><span class="wd-chip">UART</span></dd></div>
+        </dl>
       </article>
 
-      <article class="service-item">
-        <div class="service-media"><img src="assets/images/projects-python.jpg" alt="Python automation and data handling" loading="lazy" /></div>
-        <div class="service-body">
-          <div class="service-index">03</div>
-          <h3>Python Automation &amp; Data Work</h3>
-          <ul>
-            <li>Python scripting and workflow automation</li>
-            <li>Excel automation, report generation and data handling</li>
-            <li>PowerPoint and document generation with Python</li>
-            <li>Small desktop tools for repetitive tasks</li>
-          </ul>
+      <article class="wd-row wd-row--yellow">
+        <span class="wd-num">03</span>
+        <div class="wd-main">
+          <h3>Python automation</h3>
+          <p class="wd-lead">Scripts and small desktop tools that take over repetitive work.</p>
         </div>
+        <dl class="wd-detail">
+          <div><dt>You get</dt><dd>Excel automation, report generation, data handling, and PowerPoint or document generation.</dd></div>
+          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">Python</span><span class="wd-chip">MATLAB</span><span class="wd-chip">Git</span></dd></div>
+        </dl>
       </article>
 
-      <article class="service-item">
-        <div class="service-media"><img src="assets/images/services-docs.jpg" alt="Engineering design and documentation" loading="lazy" /></div>
-        <div class="service-body">
-          <div class="service-index">04</div>
-          <h3>Engineering Design &amp; Documentation</h3>
-          <ul>
-            <li>AutoCAD and engineering drawings</li>
-            <li>Technical reports, project documentation and proposals</li>
-            <li>PowerPoint presentations and technical illustrations</li>
-            <li>Design notes, test records and handover documents</li>
-          </ul>
+      <article class="wd-row wd-row--ice">
+        <span class="wd-num">04</span>
+        <div class="wd-main">
+          <h3>Design and documentation</h3>
+          <p class="wd-lead">Drawings and documents the next person can actually use.</p>
         </div>
+        <dl class="wd-detail">
+          <div><dt>You get</dt><dd>AutoCAD drawings, technical reports, presentations, design notes, test records and handover documents.</dd></div>
+          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">AutoCAD</span><span class="wd-chip">Fusion 360</span></dd></div>
+        </dl>
       </article>
     </div>
   </div>
 </section>
 
+<!-- ============ HOW I WORK ============ -->
+<section class="section" id="process">
+  <div class="container hw-grid">
+    <div class="hw-intro">
+      <h2>How I work</h2>
+      <p>Four habits that decide whether a project works when it leaves my desk.</p>
+      <figure class="hw-figure">
+        <img src="assets/images/services-pcb.jpg" alt="An engineer reviewing a PCB layout and its 3D model beside a prototype board and drawings" width="704" height="435" loading="lazy" />
+      </figure>
+    </div>
+    <ol class="hw-list">
+      <li><strong>Start with the problem.</strong> A sketch, a datasheet or a half-working prototype is enough to begin. I ask questions before I draw anything.</li>
+      <li><strong>Test before you build.</strong> Circuits and code go through simulation or a breadboard first, so a mistake costs minutes instead of a board.</li>
+      <li><strong>Hand over files you can open.</strong> Schematics, layout files, source code and a short readme, so the project does not depend on me.</li>
+      <li><strong>Say so when it is not a fit.</strong> If a job is outside what I do well, you hear it early.</li>
+    </ol>
+  </div>
+</section>
+
 <!-- ============ PROJECTS ============ -->
-<section class="section" id="projects">
+<section class="section section-alt" id="projects">
   <div class="container">
-    <h2>Selected Projects</h2>
-    <p class="section-lead">
-      A snapshot of work across embedded systems, IoT, PCB design, robotics and Python automation.
-      Full sources are available on GitHub.
-    </p>
+    <h2>Work you can open.</h2>
+    <p class="section-lead">Every project here links to its source on GitHub.</p>
 
     <div class="projects-grid projects-grid-featured">
 <article class="project-card">
@@ -167,11 +198,11 @@
           <img src="assets/images/portfolio-projects/esp32-drone-flight-controller-pcb.jpg" alt="ESP32 Drone Flight Controller PCB" loading="lazy" />
         </a>
         <div class="project-card-body">
-          <p class="project-meta">PCB Design · Embedded Systems</p>
+          <p class="project-meta">PCB design · Embedded systems</p>
           <h3>ESP32 Drone Flight Controller PCB</h3>
-          <p>Custom flight-controller hardware developed around ESP32, covering schematic capture, board layout, connector access and the embedded control architecture.</p>
+          <p>A flight-controller board built around an ESP32, from schematic and layout to connector access.</p>
           <div class="project-links">
-            <a href="https://github.com/HenryOyoto/AeroCore-Flight-Controller" target="_blank" rel="noreferrer">GitHub repository →</a>
+            <a href="https://github.com/HenryOyoto/AeroCore-Flight-Controller" target="_blank" rel="noreferrer">Source on GitHub →</a>
           </div>
         </div>
       </article>
@@ -180,11 +211,11 @@
           <img src="assets/images/portfolio-projects/tokenized-biometrics-school-feeding-program.jpg" alt="Tokenized Biometrics-Enhanced School Feeding Program" loading="lazy" />
         </a>
         <div class="project-card-body">
-          <p class="project-meta">IoT · Biometrics · Embedded Systems</p>
+          <p class="project-meta">IoT · Biometrics</p>
           <h3>Tokenized Biometrics-Enhanced School Feeding Program</h3>
-          <p>A connected embedded system combining fingerprint verification, payment workflow, device hardware and web-based monitoring into one operational process.</p>
+          <p>Fingerprint verification and payment in one workflow, with device hardware and web monitoring.</p>
           <div class="project-links">
-            <a href="https://github.com/HenryOyoto/Tokenized-Biometrics-Enhanced-School-Feeding-Program" target="_blank" rel="noreferrer">GitHub repository →</a>
+            <a href="https://github.com/HenryOyoto/Tokenized-Biometrics-Enhanced-School-Feeding-Program" target="_blank" rel="noreferrer">Source on GitHub →</a>
           </div>
         </div>
       </article>
@@ -195,58 +226,25 @@
         <div class="project-card-body">
           <p class="project-meta">Python · Automation</p>
           <h3>Excel Automation System</h3>
-          <p>A practical Python application for reducing repetitive spreadsheet work through structured inputs, processing and generated Excel outputs.</p>
+          <p>A Python desktop app that takes structured inputs and produces the Excel reports for you.</p>
           <div class="project-links">
-            <a href="https://github.com/HenryOyoto/Excel-Automation-System-GUI-Based" target="_blank" rel="noreferrer">GitHub repository →</a>
+            <a href="https://github.com/HenryOyoto/Excel-Automation-System-GUI-Based" target="_blank" rel="noreferrer">Source on GitHub →</a>
           </div>
         </div>
       </article>
     </div>
     <div class="projects-actions"><a class="btn btn-primary" href="projects.html">View all projects <span aria-hidden="true">→</span></a></div>
-</div>
-</section>
-
-<!-- ============ TOOLS ============ -->
-<section class="section section-alt" id="tools">
-  <div class="container">
-    <h2>Tools &amp; Technologies</h2>
-    <p class="section-lead">A practical toolkit across electronics design, embedded development, simulation and Python software.</p>
-    <div class="tools-controls" aria-label="Technology carousel controls"><button type="button" id="toolsPrev" aria-label="Scroll tools left">←</button><button type="button" id="toolsPause" aria-pressed="false">Pause motion</button><button type="button" id="toolsNext" aria-label="Scroll tools right">→</button></div>
-  </div>
-  <div class="tools-track-wrap">
-    <div class="tools-track" id="toolsTrack"></div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section class="section" id="skills">
-  <div class="container">
-    <h2>Skills</h2>
-    <p class="section-lead">
-      A breakdown of the areas I work in most, from silicon-level layout to the final 
-      document you can hand over with confidence.
-    </p>
-
-    <div class="skills-grid skills-grid-four">
-      <article class="skill-card"><div class="skill-media"><img src="assets/images/projects-pcb.jpg" alt="PCB design and electronics" loading="lazy" /></div><div class="skill-body"><h3>PCB &amp; Electronics</h3><ul><li>Schematic capture</li><li>PCB layout and routing</li><li>Design-rule checks</li><li>KiCad, EasyEDA and Proteus</li></ul></div></article>
-      <article class="skill-card"><div class="skill-media"><img src="assets/images/projects-iot.jpg" alt="Embedded systems and IoT" loading="lazy" /></div><div class="skill-body"><h3>Embedded &amp; IoT</h3><ul><li>ESP32, Arduino and Raspberry Pi</li><li>Embedded C/C++ and sensor interfaces</li><li>GPIO, I2C, SPI and UART peripherals</li><li>Prototyping, testing and validation</li></ul></div></article>
-      <article class="skill-card"><div class="skill-media"><img src="assets/images/projects-python.jpg" alt="Python programming and automation" loading="lazy" /></div><div class="skill-body"><h3>Python &amp; Software</h3><ul><li>Python, C++ and scripting</li><li>Excel automation</li><li>Desktop utility tools</li><li>MATLAB, Git and GitHub</li></ul></div></article>
-      <article class="skill-card"><div class="skill-media"><img src="assets/images/services-docs.jpg" alt="Engineering documentation" loading="lazy" /></div><div class="skill-body"><h3>Engineering Delivery</h3><ul><li>Technical documentation</li><li>AutoCAD drawings</li><li>Reports and presentations</li><li>Project handover materials</li></ul></div></article>
-    </div>
   </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section class="section section-alt" id="contact">
+<section class="section" id="contact">
   <div class="container">
-    <div class="contact-card">
+    <div class="contact-card contact-card--solo">
       <div class="contact-copy">
-        <p class="section-label">Contact</p>
-        <h2>Let's work together</h2>
+        <h2>Send me the problem.</h2>
         <p class="section-lead">
-          This portfolio contains selected engineering projects and technical work. For collaborations,
-          technical questions, automation work or engineering projects, you can reach me directly through
-          the channels below.
+          Tell me what you are building. I will reply with whether I can help and what I would need to start.
         </p>
 
         <div class="contact-links">
@@ -257,18 +255,18 @@
               <span>oyotohenry2021@gmail.com</span>
             </span>
           </a>
+          <a href="https://wa.me/254114364956" target="_blank" rel="noreferrer" class="contact-link">
+            <span class="icon icon-whatsapp" aria-hidden="true"></span>
+            <span class="contact-text">
+              <span class="contact-label">WhatsApp</span>
+              <span>Send a message</span>
+            </span>
+          </a>
           <a href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noreferrer" class="contact-link">
             <span class="icon icon-linkedin" aria-hidden="true"></span>
             <span class="contact-text">
               <span class="contact-label">LinkedIn</span>
               <span>Henry Oyoto</span>
-            </span>
-          </a>
-          <a href="https://x.com/henryoyoto" target="_blank" rel="noreferrer" class="contact-link">
-            <span class="icon icon-x" aria-hidden="true"></span>
-            <span class="contact-text">
-              <span class="contact-label">X</span>
-              <span>@henryoyoto</span>
             </span>
           </a>
           <a href="https://github.com/HenryOyoto" target="_blank" rel="noreferrer" class="contact-link">
@@ -279,9 +277,6 @@
             </span>
           </a>
         </div>
-      </div>
-      <div class="contact-media">
-        <img src="assets/images/contact.jpg" alt="Let's work together" loading="lazy" />
       </div>
     </div>
   </div>
@@ -325,9 +320,9 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
+          <li><a href="#services">What I do</a></li>
+          <li><a href="#process">How I work</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
         </ul>
       </div>
 
@@ -341,13 +336,10 @@
         </ul>
       </div>
     </div>
-    <details class="studio-footer">
-      <summary aria-label="Open professional studio link">Studio ↗</summary>
-      <div class="studio-footer-content">
-        <span>Selected professional work is also developed through <strong>DIELCHA DIGILAB</strong>.</span>
-        <a href="https://dielchadigilab.netlify.app" target="_blank" rel="noreferrer">Dielcha Digilab ↗</a>
-      </div>
-    </details>
+    <p class="studio-line">
+      <img src="assets/icons/dielcha-logo.svg" alt="" width="22" height="15" />
+      <span>Part of the lead engineering team at <a href="https://dielchadigilab.netlify.app" target="_blank" rel="noreferrer">Dielcha Digilab</a></span>
+    </p>
     <div class="footer-bottom">
       <span>© <span id="year"></span> Henry Oyoto. All rights reserved.</span>
     </div>
