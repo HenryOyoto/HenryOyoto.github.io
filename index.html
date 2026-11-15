@@ -1,362 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Henry Oyoto | Electrical and Computer Engineer</title>
-<meta name="description" content="Henry Oyoto is an Electrical and Computer Engineer focused on PCB design, embedded systems, IoT and Python automation." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
-<link rel="stylesheet" href="css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Henry Oyoto | Embedded Systems and IoT Engineer</title>
+<meta name="description" content="Henry Oyoto is an Embedded Systems and IoT Engineer. He designs PCBs, writes firmware and builds the apps around them.">
+<meta property="og:title" content="Henry Oyoto | Embedded Systems and IoT Engineer">
+<meta property="og:description" content="Henry Oyoto is an Embedded Systems and IoT Engineer. He designs PCBs, writes firmware and builds the apps around them.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-
-<!-- ============ HEADER ============ -->
-<header class="site-header" id="top">
-  <div class="container header-inner">
-    <a href="#top" class="logo">Henry<span>Oyoto</span></a>
-    <nav class="nav" id="nav">
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="b0" clipPathUnits="objectBoundingBox"><path d="M0.969,0.500 C0.974,0.597 0.882,0.728 0.804,0.804 C0.725,0.879 0.600,0.953 0.500,0.952 C0.400,0.951 0.272,0.873 0.202,0.798 C0.132,0.723 0.090,0.608 0.081,0.500 C0.073,0.392 0.083,0.236 0.152,0.152 C0.222,0.069 0.396,-0.010 0.500,0.002 C0.604,0.014 0.698,0.140 0.777,0.223 C0.855,0.306 0.965,0.403 0.969,0.500Z"/></clipPath><clipPath id="b1" clipPathUnits="objectBoundingBox"><path d="M0.941,0.500 C0.940,0.601 0.876,0.739 0.802,0.802 C0.729,0.865 0.602,0.878 0.500,0.880 C0.398,0.881 0.262,0.874 0.189,0.811 C0.117,0.747 0.064,0.602 0.066,0.500 C0.068,0.398 0.128,0.280 0.200,0.200 C0.273,0.121 0.399,0.025 0.500,0.024 C0.601,0.023 0.733,0.114 0.806,0.194 C0.880,0.273 0.942,0.399 0.941,0.500Z"/></clipPath><clipPath id="b2" clipPathUnits="objectBoundingBox"><path d="M0.979,0.500 C0.976,0.599 0.870,0.721 0.790,0.790 C0.710,0.860 0.600,0.914 0.500,0.917 C0.400,0.921 0.269,0.879 0.190,0.810 C0.112,0.740 0.023,0.598 0.028,0.500 C0.033,0.402 0.141,0.285 0.219,0.219 C0.298,0.153 0.402,0.109 0.500,0.105 C0.598,0.101 0.727,0.128 0.806,0.194 C0.886,0.259 0.981,0.401 0.979,0.500Z"/></clipPath><clipPath id="b3" clipPathUnits="objectBoundingBox"><path d="M0.931,0.500 C0.929,0.602 0.872,0.735 0.800,0.800 C0.728,0.865 0.595,0.895 0.500,0.890 C0.405,0.886 0.293,0.836 0.229,0.771 C0.165,0.706 0.123,0.598 0.115,0.500 C0.107,0.402 0.116,0.243 0.180,0.180 C0.244,0.117 0.394,0.122 0.500,0.123 C0.606,0.124 0.743,0.123 0.815,0.185 C0.886,0.248 0.934,0.398 0.931,0.500Z"/></clipPath><clipPath id="b4" clipPathUnits="objectBoundingBox"><path d="M0.954,0.500 C0.954,0.605 0.890,0.741 0.814,0.814 C0.738,0.888 0.606,0.940 0.500,0.941 C0.394,0.942 0.250,0.895 0.178,0.822 C0.106,0.748 0.066,0.607 0.067,0.500 C0.067,0.393 0.110,0.265 0.183,0.183 C0.255,0.100 0.395,0.005 0.500,0.005 C0.605,0.006 0.739,0.102 0.815,0.185 C0.891,0.267 0.954,0.395 0.954,0.500Z"/></clipPath><clipPath id="b5" clipPathUnits="objectBoundingBox"><path d="M0.925,0.500 C0.926,0.610 0.905,0.765 0.835,0.835 C0.764,0.904 0.600,0.928 0.500,0.917 C0.400,0.905 0.316,0.836 0.233,0.767 C0.151,0.697 0.013,0.596 0.005,0.500 C-0.002,0.404 0.105,0.263 0.188,0.188 C0.270,0.112 0.393,0.048 0.500,0.046 C0.607,0.043 0.756,0.097 0.827,0.173 C0.898,0.249 0.923,0.390 0.925,0.500Z"/></clipPath><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.94 9.94 0 0 0 4.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.09.81.83-3.01-.2-.31a8.17 8.17 0 1 1 6.95 3.84Zm4.5-6.12c-.25-.13-1.46-.72-1.69-.8-.22-.09-.39-.13-.55.12-.17.25-.63.8-.78.96-.14.17-.28.19-.53.06-.24-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.09-.16.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.02s.87 2.34.99 2.5c.13.17 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.98 5.24.98 11.5c0 5.02 3.29 9.28 7.86 10.79.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.71 5.4-5.29 5.69.42.36.79 1.07.79 2.17 0 1.56-.01 2.82-.01 3.2 0 .3.2.66.79.55A11.52 11.52 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18.9 2H22l-7.19 8.21L23 22h-6.68l-5.23-6.83L5.1 22H2l7.69-8.79L1.5 2h6.84l4.73 6.25L18.9 2Zm-1.17 18h1.85L7.3 3.9H5.31L17.73 20Z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 2-8 5-8-5h16Zm0 12H4V8l8 5 8-5v10Z"/></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1.5"/><rect x="14" y="4" width="4" height="16" rx="1.5"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z"/></symbol><symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#2e5bff"/><path d="M12 17h40M32 17v34M17 28l15 9 15-9M17 45l15-8 15 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17" r="5" fill="#ffb81f" stroke="#fff" stroke-width="2"/><circle cx="52" cy="17" r="5" fill="#ff6a5c" stroke="#fff" stroke-width="2"/><circle cx="32" cy="51" r="5" fill="#14b26b" stroke="#fff" stroke-width="2"/></symbol></defs></svg>
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Henry Oyoto, home"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg><span>Henry Oyoto</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#services">What I do</a>
-      <a href="#process">How I work</a>
-      <a href="#projects">Projects</a>
+      <a href="#work">Work</a>
+      <a href="#learn">YouTube</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="btn btn-blue" href="#contact">Say hello</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
-
-<!-- ============ HERO: copy on the left, slide image on the right, one tint per slide ============ -->
-<section class="hx" id="hero" aria-roledescription="carousel" aria-label="Henry Oyoto">
-  <div class="hx-bgs" aria-hidden="true">
-    <div class="hx-pane hx-bg hx-bg--blue is-active" data-slide="0"></div>
-    <div class="hx-pane hx-bg hx-bg--green" data-slide="1"></div>
-    <div class="hx-pane hx-bg hx-bg--yellow" data-slide="2"></div>
-    <div class="hx-pane hx-bg hx-bg--ice" data-slide="3"></div>
-  </div>
-
-  <div class="hx-inner">
-    <div class="hx-copy">
-      <p class="hx-eyebrow">Electrical and Computer Engineer</p>
-      <h1 class="hx-title">Hi, I'm <span>Henry Oyoto</span></h1>
-      <p class="hx-sub">I specialize in PCB design, embedded systems, Python automation and IoT</p>
-
-      <div class="hx-lists">
-      <ul class="hx-pane hx-list is-active" data-slide="0"><li>Schematic capture and PCB layout</li><li>3D board models and design-rule checks</li><li>BOMs and design review</li></ul>
-      <ul class="hx-pane hx-list" data-slide="1"><li>ESP32, Arduino and Raspberry Pi</li><li>Sensors, connectivity and monitoring</li><li>Robots, drones and connected devices</li></ul>
-      <ul class="hx-pane hx-list" data-slide="2"><li>AutoCAD and engineering drawings</li><li>3D enclosures and models</li><li>Reports and technical documentation</li></ul>
-      <ul class="hx-pane hx-list" data-slide="3"><li>IoT dashboards and monitoring</li><li>Python scripts and Excel automation</li><li>Desktop tools for repetitive tasks</li></ul>
+<main id="main">
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="What I work on">
+  <div class="hero-bgs" aria-hidden="true"><div class="bg bg-gold is-on" data-slide="0"></div><div class="bg bg-blue" data-slide="1"></div><div class="bg bg-green" data-slide="2"></div><div class="bg bg-coral" data-slide="3"></div></div>
+  <svg class="hero-trace" viewBox="0 0 900 640" aria-hidden="true" focusable="false">
+  <path d="M0 140H230L300 210H560L640 130H900"/>
+  <path d="M120 330H340L420 410H700L770 480H900"/>
+  <path d="M300 640V520L380 440"/>
+  <path d="M560 210V300L640 380"/>
+  <circle class="pad" cx="230" cy="140" r="11"/><circle class="pad" cx="640" cy="130" r="11"/>
+  <circle class="pad" cx="120" cy="330" r="11"/><circle class="pad" cx="700" cy="410" r="11"/>
+  <circle class="pad" cx="380" cy="440" r="11"/><circle class="pad" cx="640" cy="380" r="11"/>
+</svg>
+  <div class="wrap hero-grid">
+    <h1 class="mega" aria-label="Making the physical world intelligent.">
+      <span class="ln"><span>Making the <span class="pill pill-a" aria-hidden="true"><img src="assets/images/hero/soldering-tweezers.jpg" alt="" width="679" height="450"></span></span></span>
+      <span class="ln"><span><mark class="hl-blue">physical world</mark></span></span>
+      <span class="ln"><span><span class="pill pill-b" aria-hidden="true"><img src="assets/images/hero/pcb-3d-render.jpg" alt="" width="525" height="380"></span> <mark class="hl-gold">intelligent.</mark></span></span>
+    </h1>
+    <div class="hero-copy">
+      <p class="role">Embedded Systems and IoT Engineer</p>
+      <p class="quote">Good engineering is where <mark class="hl-blue">hardware</mark>, <mark class="hl-green">code</mark> and <mark class="hl-gold">context</mark> meet.</p>
+      <p class="lead">I design circuit boards, write firmware and build the apps around them.</p>
+      <div class="hero-actions">
+        <a class="btn btn-blue" href="projects.html">See my work</a>
+        <a class="btn btn-line" href="#contact">Say hello</a>
       </div>
-
-      <div class="hx-actions">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline">Get In Touch</a>
-      </div>
-
-      <div class="hx-controls">
-        <button type="button" class="hx-arrow" data-dir="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
-        <div class="hx-dots"><button type="button" class="hx-dot is-active" data-go="0" aria-label="PCB Design, Layout &amp; 3D" aria-current="true"></button><button type="button" class="hx-dot" data-go="1" aria-label="Embedded Systems &amp; IoT"></button><button type="button" class="hx-dot" data-go="2" aria-label="Engineering Design &amp; CAD"></button><button type="button" class="hx-dot" data-go="3" aria-label="Dashboards &amp; Python Automation"></button></div>
-        <button type="button" class="hx-arrow" data-dir="1" aria-label="Next slide"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
-        <span class="hx-label" id="hxLabel" aria-live="polite">PCB Design, Layout &amp; 3D</span>
+      <div class="soc">
+  <a class="c-li" href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noopener" aria-label="Henry on LinkedIn"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a>
+  <a class="c-x" href="https://x.com/henryoyoto" target="_blank" rel="noopener" aria-label="Henry on X"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></a>
+  <a class="c-gh" href="https://github.com/HenryOyoto" target="_blank" rel="noopener" aria-label="Henry on GitHub"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+  <a class="c-yt" href="https://www.youtube.com/@DielchaDigilab" target="_blank" rel="noopener" aria-label="YouTube channel"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg></a>
+  <a class="c-wa" href="#contact" data-contact="wa" data-text="Hi Henry, I saw your portfolio and would like to get in touch." aria-label="Message Henry on WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
+  <a class="c-mail" href="#contact" data-contact="mail" aria-label="Email Henry"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></a>
+</div>
+      <div class="controls">
+        <button class="ctl ctl-step" type="button" data-dir="-1" aria-label="Previous slide"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-prev"/></svg></button>
+        <div class="dots"><button class="dot is-on" type="button" aria-label="Show slide 1: Circuit boards and 3D layout" aria-current=true></button><button class="dot" type="button" aria-label="Show slide 2: Embedded systems and IoT"></button><button class="dot" type="button" aria-label="Show slide 3: Design and CAD"></button><button class="dot" type="button" aria-label="Show slide 4: Dashboards and Python"></button></div>
+        <button class="ctl ctl-step" type="button" data-dir="1" aria-label="Next slide"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-next"/></svg></button>
+        <button class="ctl ctl-play" type="button" aria-label="Pause slideshow"><svg class="ic i-pause" aria-hidden="true" focusable="false"><use href="#i-pause"/></svg><svg class="ic i-play" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></button>
       </div>
     </div>
-
-    <div class="hx-stage">
-      <div class="hx-pane hx-slide-img is-active" data-slide="0"><img src="assets/images/hero/hero-pcb-3d.webp" alt="3D view of a multi-layer PCB layout" width="1030" height="625" fetchpriority="high" decoding="async" class="hx-img hx-img--cutout" /></div>
-      <div class="hx-pane hx-slide-img" data-slide="1"><img src="assets/images/hero/hero-embedded-scene.webp" alt="A drone, a four-wheel robot and a robotic arm built on embedded controllers" width="1480" height="1260" loading="lazy" decoding="async" class="hx-img hx-img--cutout" /></div>
-      <div class="hx-pane hx-slide-img" data-slide="2"><img src="assets/images/hero/hero-enclosure-cad.webp" alt="3D CAD model of an enclosure with a display, battery and PCB inside" width="1036" height="748" loading="lazy" decoding="async" class="hx-img hx-img--cutout" /></div>
-      <div class="hx-pane hx-slide-img" data-slide="3"><img src="assets/images/hero/hero-iot-dashboard.webp" alt="IoT monitoring dashboard showing device status, alerts and live sensor readings" width="773" height="630" loading="lazy" decoding="async" class="hx-img hx-img--blend" /></div>
+    <div class="stage-wrap">
+      <div class="stage">
+        <div class="stage-ring" aria-hidden="true"></div>
+        <div class="stage-blob" aria-hidden="true"></div>
+        <span class="pad-dot a" aria-hidden="true"></span><span class="pad-dot b" aria-hidden="true"></span><span class="pad-dot c" aria-hidden="true"></span>
+        <div class="pane is-on" data-slide="0"><img src="assets/images/hero/pcb-board-3d.webp" alt="3D view of a multi layer PCB layout" width="1030" height="625" fetchpriority=high decoding="async"></div><div class="pane" data-slide="1"><img src="assets/images/hero/drone-robot-arm.webp" alt="A drone, a four wheel robot and a robotic arm built on embedded controllers" width="1480" height="1260" loading=lazy decoding="async"></div><div class="pane" data-slide="2"><img src="assets/images/hero/enclosure-cad.webp" alt="3D CAD model of an enclosure with a display, a battery and a PCB inside" width="1036" height="748" loading=lazy decoding="async"></div><div class="pane" data-slide="3"><img src="assets/images/hero/iot-dashboard.webp" alt="IoT monitoring dashboard showing device status, alerts and live sensor readings" width="773" height="630" loading=lazy decoding="async"></div>
+      </div>
+      <div class="slide-card"><div class="copy-stack" aria-live="polite"><div class="copy-pane is-on" data-slide="0"><h2>Circuit boards and 3D layout</h2><ul><li>Schematic capture and PCB layout</li><li>3D board models and design rule checks</li><li>Bills of materials and design review</li></ul></div><div class="copy-pane" data-slide="1"><h2>Embedded systems and IoT</h2><ul><li>ESP32, Arduino and Raspberry Pi</li><li>Sensors, connectivity and monitoring</li><li>Robots, drones and connected devices</li></ul></div><div class="copy-pane" data-slide="2"><h2>Design and CAD</h2><ul><li>AutoCAD and engineering drawings</li><li>3D enclosures and models</li><li>Reports and technical documents</li></ul></div><div class="copy-pane" data-slide="3"><h2>Dashboards and Python</h2><ul><li>IoT dashboards and monitoring</li><li>Python scripts and Excel automation</li><li>Desktop tools for repetitive tasks</li></ul></div></div></div>
     </div>
   </div>
+  <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 50C200 5 420 95 700 52 980 8 1200 85 1440 30V90H0Z"/></svg>
 </section>
 
-<!-- ============ TOOLS: scrolls left to right, pauses on hover ============ -->
-<section class="hx-tools" aria-label="Tools and technologies">
-  <div class="hx-tools__track" id="toolsTrack"></div>
-</section>
-
-<!-- ============ ABOUT ============ -->
 <section class="section" id="about">
-  <div class="container about-grid">
+  <div class="wrap about-grid">
+    <div class="collage">
+      <div class="cl-blob" aria-hidden="true"></div>
+      <figure class="shape s-b2 cl-main"><span class="shape-back"></span><img src="assets/images/about/pick-and-place-machine.jpg" alt="A pick and place machine placing parts on a green circuit board" width="678" height="452" loading="lazy"></figure>
+      <div class="cl-avatar"><svg viewBox="0 0 200 200" role="img" aria-label="Illustration of Henry at work">
+  <circle cx="100" cy="100" r="100" fill="#ffe1dc"/>
+  <path d="M18 200c0-44 40-64 82-64s82 20 82 64Z" fill="#2e5bff"/>
+  <path d="M72 140c8 22 48 22 56 0l8 4c-8 30-64 30-72 0Z" fill="#1b3fd0"/>
+  <rect x="85" y="108" width="30" height="34" rx="13" fill="#6f4430"/>
+  <circle cx="63" cy="92" r="8" fill="#7a4b33"/><circle cx="137" cy="92" r="8" fill="#7a4b33"/>
+  <ellipse cx="100" cy="86" rx="37" ry="43" fill="#8a5538"/>
+  <path d="M61 82c-5-38 20-54 39-54 22 0 45 16 39 54-9-21-21-27-39-27s-31 6-39 27Z" fill="#1d1b34"/>
+  <circle cx="85" cy="92" r="13" fill="#fff" fill-opacity=".35" stroke="#ffb81f" stroke-width="4"/>
+  <circle cx="115" cy="92" r="13" fill="#fff" fill-opacity=".35" stroke="#ffb81f" stroke-width="4"/>
+  <path d="M98 91h4" stroke="#ffb81f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="85" cy="92" r="3.4" fill="#1d1b34"/><circle cx="115" cy="92" r="3.4" fill="#1d1b34"/>
+  <path d="M88 112q12 11 24 0" fill="none" stroke="#1d1b34" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="118" y="158" width="20" height="20" rx="4" fill="#ffb81f"/>
+  <path d="M123 154v4M128 154v4M133 154v4M123 178v4M128 178v4M133 178v4" stroke="#ffb81f" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="128" cy="168" r="3" fill="#14204a"/>
+</svg></div>
+      <div class="cl-badge">Available for freelance work and collaboration</div>
+    </div>
     <div class="about-copy">
-      <h2>About</h2>
-      <p class="section-lead">
-        I'm an Electrical and Computer Engineer working across hardware and software. My work covers
-        circuit design, PCB layout, embedded systems, IoT, engineering CAD, Python automation and
-        the technical documentation that keeps a project clear and usable. I also build practical
-        scripts and automation workflows for Excel, PowerPoint, data processing and repetitive
-        office or engineering tasks.
-      </p>
-    </div>
-    <div class="about-media">
-      <img src="assets/images/about.jpg" alt="Henry Oyoto in his workspace" loading="lazy" />
-      <div class="about-badge">
-        <span class="icon icon-mail" aria-hidden="true"></span>
-        <span class="about-badge-copy"><strong>Available</strong> for freelance &amp; collaboration</span>
-        <div class="about-badge-links" aria-label="Freelance profiles">
-          <a href="https://www.fiverr.com/henry_oyoto" target="_blank" rel="noreferrer" aria-label="Fiverr profile">
-            <img src="assets/icons/fiverr-logo.png" alt="" />
-          </a>
-          <a href="https://www.upwork.com/freelancers/~011faf0ff20ef080d3" target="_blank" rel="noreferrer" aria-label="Upwork profile">
-            <img src="assets/icons/upwork-logo.png" alt="" />
-          </a>
-        </div>
+      <h2>I work on the <mark class="hl-blue">hardware</mark> and the <mark class="hl-green">software.</mark></h2>
+      <p class="lead">I'm an Embedded Systems and IoT engineer. I design circuits and PCBs, write firmware, build connected devices, draw in CAD and write Python.</p>
+      <p>I also make scripts that take over repetitive work in Excel, PowerPoint and data processing. And I write things down properly, so the next person can pick up the project without calling me.</p>
+      <div class="btn-row">
+        <a class="btn btn-ink" href="https://www.fiverr.com/henry_oyoto" target="_blank" rel="noopener">Hire me on Fiverr</a>
+        <a class="btn btn-line" href="https://www.upwork.com/freelancers/~011faf0ff20ef080d3" target="_blank" rel="noopener">Hire me on Upwork</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ WHAT I DO ============ -->
-<section class="section section-alt" id="services">
-  <div class="container">
-    <h2 class="wd-title">The <mark class="hl hl-blue">board</mark>, the <mark class="hl hl-green">firmware</mark> and the <mark class="hl hl-yellow">software</mark> around it.</h2>
-
-    <div class="wd-list">
-      <article class="wd-row wd-row--blue">
-        <span class="wd-num">01</span>
-        <div class="wd-main">
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Here is what I can <mark class="hl-coral">do for you.</mark></h2>
+      <p class="lead">The board, the code on it and the software around it. One person, so nothing gets lost between teams.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc t-blue">
+        <div class="svc-art"><div class="blob" style="clip-path:url(#b2)"></div>
+          <figure class="shape s-b4"><span class="shape-back"></span><img src="assets/images/services/pcb-design.jpg" alt="An engineer reviewing a PCB layout and its 3D model beside a prototype board" width="704" height="435" loading="lazy"></figure></div>
+        <div class="svc-body">
           <h3>PCB design</h3>
-          <p class="wd-lead">From a circuit idea to a board that is ready to be made.</p>
+          <p class="tagline">From a circuit idea to a board that is ready to be made.</p>
+          <p class="gets">You get schematics, the PCB layout, a 3D board model, a bill of materials and design review notes.</p>
+          <ul class="chips"><li><img src="assets/icons/kicad.svg" alt="" width="24" height="24" loading="lazy"><span>KiCad</span></li><li><img src="assets/icons/easyeda.svg" alt="" width="24" height="24" loading="lazy"><span>EasyEDA</span></li><li><img src="assets/icons/proteus.svg" alt="" width="24" height="24" loading="lazy"><span>Proteus</span></li><li><img src="assets/icons/circuitmaker.svg" alt="" width="24" height="24" loading="lazy"><span>CircuitMaker</span></li></ul>
         </div>
-        <dl class="wd-detail">
-          <div><dt>You get</dt><dd>Schematics, PCB layout, a 3D board model, a bill of materials and design review notes.</dd></div>
-          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">KiCad</span><span class="wd-chip">EasyEDA</span><span class="wd-chip">Proteus</span></dd></div>
-        </dl>
       </article>
-
-      <article class="wd-row wd-row--green">
-        <span class="wd-num">02</span>
-        <div class="wd-main">
+      <article class="svc t-green">
+        <div class="svc-art"><div class="blob" style="clip-path:url(#b0)"></div>
+          <figure class="shape s-b1"><span class="shape-back"></span><img src="assets/images/services/embedded-iot.jpg" alt="Arduino board on a breadboard with an ultrasonic sensor, an LCD and a remote" width="549" height="364" loading="lazy"></figure></div>
+        <div class="svc-body">
           <h3>Embedded systems and IoT</h3>
-          <p class="wd-lead">Devices that read sensors, act on what they read and report it online.</p>
+          <p class="tagline">Devices that read sensors, act on what they read and report it online.</p>
+          <p class="gets">You get firmware for ESP32, Arduino and Raspberry Pi, sensor connections, data collection and a dashboard where one is needed.</p>
+          <ul class="chips"><li><img src="assets/icons/esp32.jpg" alt="" width="24" height="24" loading="lazy"><span>ESP32</span></li><li><img src="assets/icons/arduino.svg" alt="" width="24" height="24" loading="lazy"><span>Arduino</span></li><li><img src="assets/icons/raspberry-pi.webp" alt="" width="24" height="24" loading="lazy"><span>Raspberry Pi</span></li><li><img src="assets/icons/stm32.png" alt="" width="24" height="24" loading="lazy"><span>STM32</span></li><li><img src="assets/icons/c-lang.png" alt="" width="24" height="24" loading="lazy"><span>C</span></li><li><img src="assets/icons/cpp-lang.png" alt="" width="24" height="24" loading="lazy"><span>C++</span></li><li><img src="assets/icons/wokwi.svg" alt="" width="24" height="24" loading="lazy"><span>Wokwi</span></li><li><img src="assets/icons/ltspice.svg" alt="" width="24" height="24" loading="lazy"><span>LTspice</span></li><li><img src="assets/icons/firebase.png" alt="" width="24" height="24" loading="lazy"><span>Firebase</span></li></ul>
         </div>
-        <dl class="wd-detail">
-          <div><dt>You get</dt><dd>Firmware for ESP32, Arduino and Raspberry Pi, sensor interfaces, data acquisition and a dashboard where one is needed.</dd></div>
-          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">Embedded C/C++</span><span class="wd-chip">I2C</span><span class="wd-chip">SPI</span><span class="wd-chip">UART</span></dd></div>
-        </dl>
       </article>
-
-      <article class="wd-row wd-row--yellow">
-        <span class="wd-num">03</span>
-        <div class="wd-main">
+      <article class="svc t-gold">
+        <div class="svc-art"><div class="blob" style="clip-path:url(#b4)"></div>
+          <img class="cut" src="assets/images/services/python-laptop.png" alt="Laptop showing Python code" width="738" height="384" loading="lazy"></div>
+        <div class="svc-body">
           <h3>Python automation</h3>
-          <p class="wd-lead">Scripts and small desktop tools that take over repetitive work.</p>
+          <p class="tagline">Scripts and small desktop tools that take over repetitive work.</p>
+          <p class="gets">You get Excel automation, report generation, data handling, and PowerPoint or document generation.</p>
+          <ul class="chips"><li><img src="assets/icons/python.svg" alt="" width="24" height="24" loading="lazy"><span>Python</span></li><li><img src="assets/icons/pycharm.svg" alt="" width="24" height="24" loading="lazy"><span>PyCharm</span></li><li><img src="assets/icons/vscode.svg" alt="" width="24" height="24" loading="lazy"><span>VS Code</span></li><li><img src="assets/icons/visualstudio.svg" alt="" width="24" height="24" loading="lazy"><span>Visual Studio</span></li><li><img src="assets/icons/github.svg" alt="" width="24" height="24" loading="lazy"><span>GitHub</span></li></ul>
         </div>
-        <dl class="wd-detail">
-          <div><dt>You get</dt><dd>Excel automation, report generation, data handling, and PowerPoint or document generation.</dd></div>
-          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">Python</span><span class="wd-chip">MATLAB</span><span class="wd-chip">Git</span></dd></div>
-        </dl>
       </article>
-
-      <article class="wd-row wd-row--ice">
-        <span class="wd-num">04</span>
-        <div class="wd-main">
-          <h3>Design and documentation</h3>
-          <p class="wd-lead">Drawings and documents the next person can actually use.</p>
+      <article class="svc t-coral">
+        <div class="svc-art"><div class="blob" style="clip-path:url(#b5)"></div>
+          <figure class="shape s-b3"><span class="shape-back"></span><img src="assets/images/services/design-documents.jpg" alt="Laptop, clipboard and engineering drawings on a desk" width="738" height="384" loading="lazy"></figure></div>
+        <div class="svc-body">
+          <h3>Design and documents</h3>
+          <p class="tagline">Drawings and documents the next person can actually use.</p>
+          <p class="gets">You get AutoCAD drawings, technical reports, presentations, design notes, test records and handover documents.</p>
+          <ul class="chips"><li><img src="assets/icons/autocad.svg" alt="" width="24" height="24" loading="lazy"><span>AutoCAD</span></li><li><img src="assets/icons/freecad.svg" alt="" width="24" height="24" loading="lazy"><span>FreeCAD</span></li><li><img src="assets/icons/tinkercad.svg" alt="" width="24" height="24" loading="lazy"><span>Tinkercad</span></li></ul>
         </div>
-        <dl class="wd-detail">
-          <div><dt>You get</dt><dd>AutoCAD drawings, technical reports, presentations, design notes, test records and handover documents.</dd></div>
-          <div><dt>Tools</dt><dd class="wd-chips"><span class="wd-chip">AutoCAD</span><span class="wd-chip">Fusion 360</span></dd></div>
-        </dl>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ HOW I WORK ============ -->
-<section class="section" id="process">
-  <div class="container hw-grid">
-    <div class="hw-intro">
-      <h2>How I work</h2>
-      <p>Four habits that decide whether a project works when it leaves my desk.</p>
-      <figure class="hw-figure">
-        <img src="assets/images/services-pcb.jpg" alt="An engineer reviewing a PCB layout and its 3D model beside a prototype board and drawings" width="704" height="435" loading="lazy" />
-      </figure>
-    </div>
-    <ol class="hw-list">
-      <li><strong>Start with the problem.</strong> A sketch, a datasheet or a half-working prototype is enough to begin. I ask questions before I draw anything.</li>
-      <li><strong>Test before you build.</strong> Circuits and code go through simulation or a breadboard first, so a mistake costs minutes instead of a board.</li>
-      <li><strong>Hand over files you can open.</strong> Schematics, layout files, source code and a short readme, so the project does not depend on me.</li>
-      <li><strong>Say so when it is not a fit.</strong> If a job is outside what I do well, you hear it early.</li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ PROJECTS ============ -->
-<section class="section section-alt" id="projects">
-  <div class="container">
-    <h2>Work you can open.</h2>
-    <p class="section-lead">Every project here links to its source on GitHub.</p>
-
-    <div class="projects-grid projects-grid-featured">
-<article class="project-card">
-        <a href="https://github.com/HenryOyoto/AeroCore-Flight-Controller" target="_blank" rel="noreferrer" class="project-card-media">
-          <img src="assets/images/portfolio-projects/esp32-drone-flight-controller-pcb.jpg" alt="ESP32 Drone Flight Controller PCB" loading="lazy" />
-        </a>
-        <div class="project-card-body">
-          <p class="project-meta">PCB design · Embedded systems</p>
-          <h3>ESP32 Drone Flight Controller PCB</h3>
-          <p>A flight-controller board built around an ESP32, from schematic and layout to connector access.</p>
-          <div class="project-links">
-            <a href="https://github.com/HenryOyoto/AeroCore-Flight-Controller" target="_blank" rel="noreferrer">Source on GitHub →</a>
-          </div>
-        </div>
-      </article>
-<article class="project-card">
-        <a href="https://github.com/HenryOyoto/Tokenized-Biometrics-Enhanced-School-Feeding-Program" target="_blank" rel="noreferrer" class="project-card-media">
-          <img src="assets/images/portfolio-projects/tokenized-biometrics-school-feeding-program.jpg" alt="Tokenized Biometrics-Enhanced School Feeding Program" loading="lazy" />
-        </a>
-        <div class="project-card-body">
-          <p class="project-meta">IoT · Biometrics</p>
-          <h3>Tokenized Biometrics-Enhanced School Feeding Program</h3>
-          <p>Fingerprint verification and payment in one workflow, with device hardware and web monitoring.</p>
-          <div class="project-links">
-            <a href="https://github.com/HenryOyoto/Tokenized-Biometrics-Enhanced-School-Feeding-Program" target="_blank" rel="noreferrer">Source on GitHub →</a>
-          </div>
-        </div>
-      </article>
-<article class="project-card">
-        <a href="https://github.com/HenryOyoto/Excel-Automation-System-GUI-Based" target="_blank" rel="noreferrer" class="project-card-media">
-          <img src="assets/images/portfolio-projects/excel-automation-system.jpg" alt="Excel Automation System" loading="lazy" />
-        </a>
-        <div class="project-card-body">
-          <p class="project-meta">Python · Automation</p>
-          <h3>Excel Automation System</h3>
-          <p>A Python desktop app that takes structured inputs and produces the Excel reports for you.</p>
-          <div class="project-links">
-            <a href="https://github.com/HenryOyoto/Excel-Automation-System-GUI-Based" target="_blank" rel="noreferrer">Source on GitHub →</a>
-          </div>
-        </div>
-      </article>
-    </div>
-    <div class="projects-actions"><a class="btn btn-primary" href="projects.html">View all projects <span aria-hidden="true">→</span></a></div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="section" id="contact">
-  <div class="container">
-    <div class="contact-card contact-card--solo">
-      <div class="contact-copy">
-        <h2>Send me the problem.</h2>
-        <p class="section-lead">
-          Tell me what you are building. I will reply with whether I can help and what I would need to start.
-        </p>
-
-        <div class="contact-links">
-          <a href="mailto:oyotohenry2021@gmail.com" class="contact-link">
-            <span class="icon icon-mail" aria-hidden="true"></span>
-            <span class="contact-text">
-              <span class="contact-label">Email</span>
-              <span>oyotohenry2021@gmail.com</span>
-            </span>
-          </a>
-          <a href="https://wa.me/254114364956" target="_blank" rel="noreferrer" class="contact-link">
-            <span class="icon icon-whatsapp" aria-hidden="true"></span>
-            <span class="contact-text">
-              <span class="contact-label">WhatsApp</span>
-              <span>Send a message</span>
-            </span>
-          </a>
-          <a href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noreferrer" class="contact-link">
-            <span class="icon icon-linkedin" aria-hidden="true"></span>
-            <span class="contact-text">
-              <span class="contact-label">LinkedIn</span>
-              <span>Henry Oyoto</span>
-            </span>
-          </a>
-          <a href="https://github.com/HenryOyoto" target="_blank" rel="noreferrer" class="contact-link">
-            <span class="icon icon-github" aria-hidden="true"></span>
-            <span class="contact-text">
-              <span class="contact-label">GitHub</span>
-              <span>HenryOyoto</span>
-            </span>
-          </a>
-        </div>
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="head-row">
+      <div class="section-head">
+        <h2>Work you can <mark class="hl-green">open and read.</mark></h2>
+        <p class="lead">Every project links to its source code on GitHub.</p>
       </div>
+      <a class="btn btn-blue" href="projects.html">See the project pictures</a>
+    </div>
+    <ul class="work-list"><li><a class="work-row t-blue" href="https://github.com/HenryOyoto/AeroCore-Flight-Controller" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">ESP32 Drone Flight Controller PCB</span><span class="w-desc">A flight controller board built around an ESP32. I did the schematic, the board layout and the connector access.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-green" href="https://github.com/HenryOyoto/ESP32-Health-Data-Acquisition-and-Monitoring-Unit" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">ESP32 Health Data Acquisition and Monitoring Unit</span><span class="w-desc">An ESP32 unit with its own PCB. It reads health sensors, collects the data and shows it for monitoring.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-gold" href="https://github.com/HenryOyoto/Tokenized-Biometrics-Enhanced-School-Feeding-Program" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">Tokenized Biometrics School Feeding Program</span><span class="w-desc">Fingerprint check and payment in one flow, with the device hardware and a web page to watch it.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-coral" href="https://github.com/HenryOyoto/Excel-Automation-System-GUI-Based" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">Excel Automation System</span><span class="w-desc">A Python desktop app. You fill in the inputs and it builds the Excel reports for you.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-blue" href="https://github.com/HenryOyoto/Work-Tracker-Desktop-App" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">Work Tracker Desktop App</span><span class="w-desc">A desktop app that keeps client work, project activity, records and reports in one place.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-green" href="https://github.com/HenryOyoto/PCB-Design-Review-and-DFM" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">PCB Design Review and DFM</span><span class="w-desc">A review process that finds layout and manufacturing problems before a board goes to the factory.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-gold" href="https://github.com/HenryOyoto/Autonomous-4-Wheel-Robot" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">Autonomous 4 Wheel Robot</span><span class="w-desc">A four wheel robot with sensors and control code. I tested how well it finds its way on its own.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li><li><a class="work-row t-coral" href="https://github.com/HenryOyoto/Smart-Parking-and-Management-System-with-Mpesa-Integration" target="_blank" rel="noopener"><span class="pad-mark" aria-hidden="true"></span><span class="w-title">Smart Parking and Management System with M-Pesa</span><span class="w-desc">A parking system that senses free slots, shows live status and takes payment through M-Pesa.</span><span class="w-go" aria-hidden="true"><svg class="ic ic-stroke" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span></a></li></ul>
+  </div>
+</section>
+
+<section class="section how" id="process">
+  <div class="wrap how-grid">
+    <div class="how-intro">
+      <h2>How I like <mark class="hl-gold">to work.</mark></h2>
+      <p class="lead">Four habits that decide whether a project still works after it leaves my desk.</p>
+      <figure class="shape s-b4"><span class="shape-back"></span><img src="assets/images/about/desk-pcb-and-code.jpg" alt="Hands on a keyboard with a PCB layout and code open on two monitors" width="600" height="400" loading="lazy"></figure>
+    </div>
+    <ul class="how-list">
+      <li class="t-blue"><strong>Start with the problem.</strong>A sketch, a datasheet or a half working prototype is enough to begin. I ask questions before I draw anything.</li>
+      <li class="t-green"><strong>Test before you build.</strong>Circuits and code go through simulation or a breadboard first, so a mistake costs minutes and not a board.</li>
+      <li class="t-gold"><strong>Hand over files you can open.</strong>Schematics, layout files, source code and a short readme, so the project does not depend on me.</li>
+      <li class="t-coral"><strong>Say so when it is not a fit.</strong>If a job is outside what I do well, you hear it early.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section learn" id="learn">
+  <div class="wrap learn-grid">
+    <div class="learn-copy">
+      <h2>I also teach <mark class="hl-coral">what I know.</mark></h2>
+      <p class="lead">I publish useful tutorials on YouTube, made for people who are learning. If you get stuck on a board, a sensor or a sketch, there may already be a video that helps.</p>
+      <a class="btn btn-yt" href="https://www.youtube.com/@DielchaDigilab" target="_blank" rel="noopener"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg><span>Watch on YouTube</span></a>
+    </div>
+    <a class="player" href="https://www.youtube.com/@DielchaDigilab" target="_blank" rel="noopener" aria-label="Open the Dielcha Digilab YouTube channel">
+      <span class="screen" aria-hidden="true">
+        <svg class="screen-trace" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice"><path d="M0 70H120L160 110H300L340 70H480"/><path d="M0 200H90L130 160H260L300 200H480"/><path d="M240 0V60M240 210V270"/><circle cx="120" cy="70" r="6"/><circle cx="340" cy="70" r="6"/><circle cx="90" cy="200" r="6"/><circle cx="300" cy="200" r="6"/></svg>
+        <span class="chrome"><i></i><i></i><i></i></span>
+        <span class="play"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span>
+        <span class="bar-track"><span class="bar-fill"></span></span>
+      </span>
+      <span class="player-meta">
+        <span class="avatar"><img src="assets/icons/dielcha-logo.svg" alt="" width="40" height="27"></span>
+        <span class="who"><strong>@DielchaDigilab</strong><span>Free tutorials for learning</span></span>
+        <span class="yt-chip"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg></span>
+      </span>
+    </a>
+  </div>
+</section>
+
+
+<section class="section bench" id="bench">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>A look at <mark class="hl-blue">my workbench.</mark></h2>
+      <p class="lead">A few pictures from where the work happens.</p>
+    </div>
+    <div class="bench-grid">
+      <figure class="g g-arch t-gold"><span class="shape s-arch"><span class="shape-back"></span><img src="assets/images/bench/arduino-robot-desk.jpg" alt="A desk with an Arduino board, a robot arm, a small robot car and circuit drawings" width="507" height="341" loading="lazy" style="object-position:30% 50%"></span></figure>
+      <figure class="g g-blob t-coral"><span class="shape s-b3"><span class="shape-back"></span><img src="assets/images/bench/electronics-workbench-generated.jpg" alt="A laptop with code open in front of glowing screens" width="738" height="414" loading="lazy" style="object-position:35% 50%"></span></figure>
+      <figure class="g g-cap t-green"><span class="shape s-pill"><span class="shape-back"></span><img src="assets/images/bench/robot-arm-workbench.jpg" alt="A robot arm, a small plant and a wheeled robot beside circuit drawings" width="512" height="341" loading="lazy" style="object-position:82% 50%"></span></figure>
     </div>
   </div>
 </section>
 
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="container">
+<section class="section contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-left">
+      <h2>Send me <mark class="hl-gold">the problem.</mark></h2>
+      <p class="lead">Tell me what you are building. I will reply with whether I can help and what I would need to start.</p>
+      <img class="note" src="assets/images/contact/sticky-note.png" alt="A yellow sticky note that says: Don't hesitate to contact me" width="341" height="369" loading="lazy">
+    </div>
+    <div class="links"><a class="link link-main" href="#contact" data-contact="mail"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span><span class="txt"><strong>Write me an email</strong><span>Tell me about your project</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-wa" href="#contact" data-contact="wa" data-text="Hi Henry, I saw your portfolio and would like to get in touch."><span class="badge"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></span><span class="txt"><strong>WhatsApp</strong><span>Send me a message</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-li" href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noopener"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></span><span class="txt"><strong>LinkedIn</strong><span>Connect with me</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-x" href="https://x.com/henryoyoto" target="_blank" rel="noopener"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="txt"><strong>X</strong><span>Follow me</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-gh" href="https://github.com/HenryOyoto" target="_blank" rel="noopener"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-github"/></svg></span><span class="txt"><strong>GitHub</strong><span>Read my code</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-fv" href="https://www.fiverr.com/henry_oyoto" target="_blank" rel="noopener"><span class="badge"><img src="assets/icons/fiverr-logo.png" alt="" width="50" height="50"></span><span class="txt"><strong>Fiverr</strong><span>Hire me there</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a><a class="link link-up" href="https://www.upwork.com/freelancers/~011faf0ff20ef080d3" target="_blank" rel="noopener"><span class="badge"><img src="assets/icons/upwork-logo.png" alt="" width="50" height="50"></span><span class="txt"><strong>Upwork</strong><span>Hire me there</span></span><svg class="ic ic-stroke go" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="logo">Henry<span style="color:#7dd3fc">Oyoto</span></div>
-        <p>
-          Electrical and Computer Engineer working across PCB design, embedded systems,
-          IoT, Python automation, engineering design and technical documentation.
-        </p>
-        <div class="footer-social">
-          <a href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-            <span class="icon icon-linkedin" aria-hidden="true"></span>
-          </a>
-          <a href="https://x.com/henryoyoto" target="_blank" rel="noreferrer" aria-label="X">
-            <span class="icon icon-x" aria-hidden="true"></span>
-          </a>
-          <a href="https://github.com/HenryOyoto" target="_blank" rel="noreferrer" aria-label="GitHub">
-            <span class="icon icon-github" aria-hidden="true"></span>
-          </a>
-          <a href="https://wa.me/254114364956" target="_blank" rel="noreferrer" aria-label="WhatsApp">
-            <span class="icon icon-whatsapp" aria-hidden="true"></span>
-          </a>
-          <a href="mailto:oyotohenry2021@gmail.com" aria-label="Email">
-            <span class="icon icon-mail" aria-hidden="true"></span>
-          </a>
-        </div>
-        <div class="footer-hire">
-          <span class="footer-hire-label">HIRE ME</span>
-          <a href="https://www.upwork.com/freelancers/~011faf0ff20ef080d3" target="_blank" rel="noreferrer" aria-label="Upwork profile"><img src="assets/icons/upwork-logo.png" alt="Upwork" /></a>
-          <a href="https://www.fiverr.com/henry_oyoto" target="_blank" rel="noreferrer" aria-label="Fiverr profile"><img src="assets/icons/fiverr-logo.png" alt="Fiverr" /></a>
-        </div>
+        <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg><span>Henry Oyoto</span></a>
+        <p>Embedded Systems and IoT Engineer. I design circuit boards, write firmware and build the apps around them.</p>
+        <div class="soc">
+  <a class="c-li" href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noopener" aria-label="Henry on LinkedIn"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a>
+  <a class="c-x" href="https://x.com/henryoyoto" target="_blank" rel="noopener" aria-label="Henry on X"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></a>
+  <a class="c-gh" href="https://github.com/HenryOyoto" target="_blank" rel="noopener" aria-label="Henry on GitHub"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+  <a class="c-yt" href="https://www.youtube.com/@DielchaDigilab" target="_blank" rel="noopener" aria-label="YouTube channel"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg></a>
+  <a class="c-wa" href="#contact" data-contact="wa" data-text="Hi Henry, I saw your portfolio and would like to get in touch." aria-label="Message Henry on WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
+  <a class="c-mail" href="#contact" data-contact="mail" aria-label="Email Henry"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></a>
+</div>
       </div>
-
-      <div class="footer-col">
-        <h4>Explore</h4>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#services">What I do</a></li>
-          <li><a href="#process">How I work</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="#learn">YouTube</a></li>
         </ul>
-      </div>
-
+      </nav>
       <div class="footer-col">
-        <h4>Get in touch</h4>
+        <h2>Hire me</h2>
         <ul>
-          <li><a href="mailto:oyotohenry2021@gmail.com">oyotohenry2021@gmail.com</a></li>
-          <li><a href="https://wa.me/254114364956" target="_blank" rel="noreferrer">WhatsApp</a></li>
-          <li><a href="https://www.linkedin.com/in/henryoyoto" target="_blank" rel="noreferrer">LinkedIn</a></li>
-          <li><a href="https://github.com/HenryOyoto" target="_blank" rel="noreferrer">GitHub</a></li>
+          <li><a href="#contact" data-contact="mail">Send an email</a></li>
+          <li><a href="https://www.fiverr.com/henry_oyoto" target="_blank" rel="noopener">On Fiverr</a></li>
+          <li><a href="https://www.upwork.com/freelancers/~011faf0ff20ef080d3" target="_blank" rel="noopener">On Upwork</a></li>
         </ul>
       </div>
     </div>
-    <p class="studio-line">
-      <img src="assets/icons/dielcha-logo.svg" alt="" width="22" height="15" />
-      <span>Part of the lead engineering team at <a href="https://dielchadigilab.netlify.app" target="_blank" rel="noreferrer">Dielcha Digilab</a></span>
-    </p>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Henry Oyoto. All rights reserved.</span>
-    </div>
+    <p class="wordmark" aria-hidden="true">Henry Oyoto</p>
+    <p class="footer-bottom">&copy; <span class="year">2026</span> Henry Oyoto. All rights reserved.</p>
   </div>
 </footer>
-
-<!-- ============ FLOATING WHATSAPP ============ -->
-<a
-  href="https://wa.me/254114364956?text=Hi%20Henry%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
-  target="_blank"
-  rel="noreferrer"
-  class="whatsapp-fab"
-  aria-label="Chat on WhatsApp"
->
-  <span class="icon icon-whatsapp icon-fab" aria-hidden="true"></span>
-</a>
-
-<script src="js/script.js"></script>
+<a class="wa-fab" href="#contact" data-contact="wa" data-text="Hi Henry, I saw your portfolio and would like to get in touch." aria-label="Chat with Henry on WhatsApp"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg></a>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

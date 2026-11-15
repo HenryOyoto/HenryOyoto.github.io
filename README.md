@@ -1,23 +1,24 @@
-# Henry Oyoto — Personal Portfolio
+# Henry Oyoto, Embedded Systems and IoT Engineer
 
-Static GitHub Pages portfolio for Henry Oyoto.
+A static portfolio for GitHub Pages. Plain HTML, one stylesheet and one script. No build step.
 
-## DIELCHA alignment
+## Files
 
-The Projects section now uses the same selected project names and cover imagery presented on DIELCHA DIGILAB. The project source links are kept under the personal `HenryOyoto` GitHub account, while DIELCHA remains the engineering-studio presentation of the work.
+- index.html is the home page.
+- projects.html shows all eight projects with their pictures.
+- assets/css/site.css holds all the styling.
+- assets/js/site.js runs the hero slideshow, the mobile menu and the contact links.
+- assets/images is sorted by section: hero, about, services, bench, contact and projects.
+- assets/icons has the tool logos, the Fiverr and Upwork logos, the channel logo and the favicon.
 
-The site is intentionally static: HTML, CSS, JavaScript and local assets only. No build step or server is required.
+## Run it locally
 
-## GitHub Pages
+Open index.html in a browser, or run `python -m http.server 8000` and visit http://localhost:8000.
 
-Upload/commit the contents of this repository to `HenryOyoto/HenryOyoto.github.io`. Relative asset paths are preserved for GitHub Pages.
+## Publish
 
+Copy everything in this folder into the HenryOyoto.github.io repository, commit and push.
 
-## Replacing the hero placeholder images
+## Changing contact details
 
-Two distinct, named placeholder images are used for the hero sections:
-
-- `assets/images/hero-home-embedded-systems.svg` — homepage hero background.
-- `assets/images/hero-projects-engineering-work.svg` — projects-page hero background.
-
-Replace the contents of each file while keeping its filename and SVG format, or update the matching `src` in `index.html` / `projects.html` if using JPG or PNG. The freelance platform logos are `assets/icons/upwork-logo.png` and `assets/icons/fiverr-logo.png`. Their links temporarily point to the GitHub profile until real profile URLs are available.
+The email address and WhatsApp number are stored (encoded) at the top of assets/js/site.js, so they never appear as plain text on the page. To change them, replace the two encoded strings with new ones made with btoa("new value") in the browser console.
